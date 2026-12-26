@@ -1,4 +1,4 @@
-# Iris Flower Classifier
+# K-Nearest Neighbors classifier from scratch
 
 This is my first C++ project. It is a small command-line program that uses the
 K-nearest neighbors (KNN) algorithm to predict an Iris flower species from four
